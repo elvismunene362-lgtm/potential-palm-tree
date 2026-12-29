@@ -1,11 +1,12 @@
 import random
-print("----------------------------------------------------")
+print("-" * 40)
 print()
 print("       Welcome to jargon jumble!        ")
 print("     A tech-themed Word Scramble game    ")
 print()
-print("----------------------------------------------------")
+print("-" * 40)
 
+score = 0
 num_ROUNDS = 5
 current_round = 1
 
@@ -48,6 +49,8 @@ while current_round <= num_ROUNDS:
     break
   elif user_input == word:
     print(f"✅Correct")
+    score += 1
   else:
     print(f"Sorry the word was {word}")
   current_round += 1
+print(f"your score is: {score}/5")
